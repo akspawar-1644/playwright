@@ -1,0 +1,29 @@
+{
+  "name": "playwright_framework",
+  "version": "1.0.0",
+  "description": "SauceDemo Playwright end-to-end testing framework",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:all": "playwright test",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@playwright/mcp": "^0.0.87"
+  }
+}
