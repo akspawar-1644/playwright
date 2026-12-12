@@ -17,6 +17,7 @@ base.beforeEach(async ({ page }) => {
 });
 
 base.afterEach(async ({ page }, testInfo) => {
+  console.log(`Test status: ${testInfo.status}, expected: ${testInfo.expectedStatus}`);
   if (testInfo.status === testInfo.expectedStatus) {
     return;
   }
